@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "groq-quota-guard"
+version = "0.1.0"
+description = "Token-budget pacing and classified 429 retries for rate-limited LLM APIs (Groq free tier first)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Yegor Gaidar" }]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
